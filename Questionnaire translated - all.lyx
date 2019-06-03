@@ -77,7 +77,34 @@
 \begin_body
 
 \begin_layout Standard
-TODO: bold
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+To resume enumerate:
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+package{enumitem}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{enumerate}[resume] instead of 
+\backslash
+begin{enumerate}
+\end_layout
+
+\begin_layout Plain Layout
+To remove indentation: [leftmargin=*]
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Paragraph
@@ -90,9 +117,8 @@ Priming
 \begin_inset Newline newline
 \end_inset
 
-It was produced by two social science researchers.
+It was conceived by two researchers in social science.
  It lasts about 15-20 minutes.
- 
 \end_layout
 
 \begin_layout Enumerate
@@ -101,7 +127,7 @@ It was produced by two social science researchers.
 \begin_inset Newline newline
 \end_inset
 
-It was produced by two social science researchers.
+It was conceived by two researchers in social science.
  It lasts about 15-20 minutes.
 \begin_inset Newline newline
 \end_inset
@@ -110,22 +136,23 @@ It was produced by two social science researchers.
 \begin_inset Newline newline
 \end_inset
 
-Before starting, please read carefully the information below on fine particle
- pollution: 
+Before starting, please read carefully the information below on particulate
+ matter pollution: 
 \end_layout
 
 \begin_layout Itemize
-fine particles are responsible for 48,000 deaths in France each year; 
+particulate matter are responsible for 48,000 deaths in France each year;
+ 
 \end_layout
 
 \begin_layout Itemize
-fine particles reduce the life expectancy of French people by 9 months;
+particulate matter reduce the life expectancy of French people by 9 months;
  
 \end_layout
 
 \begin_layout Itemize
 reducing fuel consumption would reduce the health problems associated with
- fine particles.
+ particulate matter.
  
 \begin_inset Newline newline
 \end_inset
@@ -146,13 +173,13 @@ literal "false"
 
 \end_layout
 
-\begin_layout Itemize
+\begin_layout Enumerate
 [Info CC] Welcome to this survey.
  
 \begin_inset Newline newline
 \end_inset
 
-It was produced by two social science researchers.
+It was conceived by two researchers in social science.
  It lasts about 15-20 minutes.
 \begin_inset Newline newline
 \end_inset
@@ -190,9 +217,12 @@ According to scientists, in the absence of ambitious measures:
 \end_layout
 
 \begin_layout Itemize
-a large proportion of species face an increased risk of extinction; natural
- disasters will intensify (hurricanes, heat waves, droughts, floods, forest
- fires, etc.); 
+a large proportion of species face an increased risk of extinction;
+\end_layout
+
+\begin_layout Itemize
+natural disasters will intensify (hurricanes, heat waves, droughts, floods,
+ forest fires, etc.); 
 \end_layout
 
 \begin_layout Itemize
@@ -331,27 +361,65 @@ How many people live in your household? Household includes: you, your family
 \end_layout
 
 \begin_layout Enumerate
-What is your net monthly income (in euros)? All income (before withholding
- tax) is included here: salaries, pensions, allowances, APL [housing allowance],
- land income, etc.
- 
-\end_layout
-
-\begin_layout Enumerate
-What is the net monthly income (in euros) of your household? All income
+What is your net 
+\series bold
+\bar under
+monthly
+\series default
+\bar default
+ income (in euros)? 
+\series bold
+\bar under
+All income
+\series default
+\bar default
  (before withholding tax) is included here: salaries, pensions, allowances,
  APL [housing allowance], land income, etc.
  
 \end_layout
 
 \begin_layout Enumerate
-In your household how many people are 14 years old or older (including yourself)
+What is the net 
+\series bold
+\bar under
+monthly
+\series default
+\bar default
+ income (in euros) 
+\series bold
+\bar under
+of your household
+\series default
+\bar default
 ? 
+\series bold
+\bar under
+All income
+\series default
+\bar default
+ (before withholding tax) is included here: salaries, pensions, allowances,
+ APL [housing allowance], land income, etc.
+ 
 \end_layout
 
 \begin_layout Enumerate
-In your household, how many people are over the age of majority (including
- you)? 
+In your household how many people are 14 years old or older (
+\series bold
+\bar under
+including yourself
+\series default
+\bar default
+)? 
+\end_layout
+
+\begin_layout Enumerate
+In your household, how many people are over the age of majority (
+\series bold
+\bar under
+including yourself
+\series default
+\bar default
+)? 
 \end_layout
 
 \begin_layout Paragraph
@@ -413,8 +481,8 @@ Electric or hybrid; Diesel; Gasoline; Other
 \end_layout
 
 \begin_layout Enumerate
-[One vehicle] What is the average fuel consumption of your vehicle? (in
- Liters per 100 km)
+[One vehicle] What is the average fuel economy of your vehicle? (in Liters
+ per 100 km)
 \end_layout
 
 \begin_layout Enumerate
@@ -447,8 +515,8 @@ Electric or hybrid; Diesel; Gasoline; Other
 \end_layout
 
 \begin_layout Enumerate
-[At least two vehicles] What is the average fuel consumption of all your
- vehicles? (in Liters per 100 km) 
+[At least two vehicles] What is the average fuel economy of all your vehicles?
+ (in Liters per 100 km) 
 \end_layout
 
 \begin_layout Enumerate
@@ -495,7 +563,7 @@ The government is studying a fuel tax increase, whose revenues would be
 
 \begin_layout Itemize
 [an increase in the price of gasoline by 11 cents per liter and diesel by
- 13 cents per liter / 13% increase in the price of gas, and a 15% increase
+ 13 cents per liter / a 13% increase in the price of gas, and a 15% increase
  in the price of heating oil]; 
 \end_layout
 
@@ -510,8 +578,12 @@ an annual payment of [60 / 50]€ to each adult, or [120 / 100]€ per year
 \begin_inset Newline newline
 \end_inset
 
+
+\series bold
 In terms of purchasing power, would your household be a winner or a loser
- with such a measure? 
+ with such a measure?
+\series default
+ 
 \emph on
 
 \begin_inset Newline newline
@@ -527,7 +599,10 @@ Winner; Unaffected; Loser
 \emph on
 Winner
 \emph default
- selected] According to you, your household's purchasing power would increase:
+ selected] 
+\series bold
+According to you, your household's purchasing power would increase:
+\series default
  
 \emph on
 
@@ -574,8 +649,11 @@ uc] € per year
 \emph on
 Loser
 \emph default
- selected] According to you, the purchasing power of your household would
- decrease: 
+ selected] 
+\series bold
+According to you, the purchasing power of your household would decrease:
+\series default
+ 
 \emph on
 
 \begin_inset Newline newline
@@ -625,7 +703,12 @@ uc] € per year
 \end_layout
 
 \begin_layout Enumerate
-If fuel prices increased by 50 cents per liter, by how much would your household
+If fuel prices increased by 50 cents per liter, by how much would 
+\series bold
+\bar under
+your household
+\series default
+\bar default
  reduce its fuel consumption? 
 \emph on
 
@@ -671,8 +754,13 @@ I would change my consumption significantly
 
 \begin_layout Enumerate
 In your opinion, if [fuel prices increased by 50 cents per liter / gas and
- heating oil prices increased by 30%], by how much would the French reduce
- their consumption on average? 
+ heating oil prices increased by 30%], by how much would 
+\series bold
+\bar under
+French people
+\series default
+\bar default
+ reduce their consumption on average? 
 \emph on
 
 \begin_inset Newline newline
@@ -701,7 +789,11 @@ an increase in the price of gasoline by 11 cents per liter and diesel by
 
 \begin_layout Itemize
 an increase of 13% in the price of gas, and 15% in the price of heating
- oil; an annual payment of 110€ to each adult, or 220€ per year for a couple.
+ oil;
+\end_layout
+
+\begin_layout Itemize
+an annual payment of 110€ to each adult, or 220€ per year for a couple.
  
 \begin_inset Newline newline
 \end_inset
@@ -710,16 +802,17 @@ an increase of 13% in the price of gas, and 15% in the price of heating
 \begin_inset Newline newline
 \end_inset
 
-In terms of purchasing power, would your household be a winner or a loser
- with such a measure? 
+
+\series bold
+In terms of purchasing power, would your household win or loser with such
+ a measure? 
+\series default
 \emph on
 
 \begin_inset Newline newline
 \end_inset
 
-Winner; Unaffected; Loser
-\emph default
- 
+Win; Be unaffected; Lose
 \end_layout
 
 \begin_layout Enumerate
@@ -727,7 +820,10 @@ Winner; Unaffected; Loser
 \emph on
 Winner
 \emph default
- selected] According to you, your household's purchasing power would increase:
+ selected] 
+\series bold
+According to you, your household's purchasing power would increase:
+\series default
  
 \emph on
 
@@ -774,8 +870,11 @@ uc] € per year
 \emph on
 Loser
 \emph default
- selected] According to you, the purchasing power of your household would
- decrease: 
+ selected] 
+\series bold
+According to you, the purchasing power of your household would decrease:
+\series default
+ 
 \emph on
 
 \begin_inset Newline newline
@@ -839,8 +938,8 @@ Yes; No; PNR (Don't know, don't say)
 \end_layout
 
 \begin_layout Enumerate
-In your opinion, which categories would lose purchasing power with such
- a measure? (Several answers possible) 
+In your opinion, which categories would lose [ [blank] / purchasing power]
+ with such a measure? (Several answers possible) 
 \emph on
 
 \begin_inset Newline newline
@@ -893,8 +992,14 @@ an annual payment of 110€ to each adult, or 220€ per year for a couple.
 \end_layout
 
 \begin_layout Standard
-In five out of six cases, a household with the same characteristics as you
- would [win / lose].
+In five out of six cases, a household with the same characteristics as yours
+ would 
+\series bold
+\bar under
+[win / lose]
+\series default
+\bar default
+.
  (The characteristics taken into account are: heating with [source] for
  a dwelling of [size] m²; [distance] km covered with an average consumption
  of [fuel economy] liters per 100 km).
@@ -984,8 +1089,8 @@ Why do you think this measure is unwanted? (Maximum three answers)
 
 Is ineffective in reducing pollution; Alternatives are insufficient or too
  expensive; Penalizes rural areas; Decreases my purchasing power; Decreases
- the purchasing power of some modest households; Harm the economy and employment
-; Is a pretext for raising taxes; For none of these reasons; Other (specify):
+ the purchasing power of some modest households; Harms the economy and employmen
+t; Is a pretext for raising taxes; For none of these reasons; Other (specify):
 \emph default
  
 \end_layout
@@ -996,8 +1101,13 @@ Tax & targeted dividend
 
 \begin_layout Enumerate
 The government is studying an increase in the carbon tax, whose revenues
- would be redistributed to the [20 / 30 / 40 / 50]% of the poorest French
- people only.
+ would be redistributed 
+\series bold
+\bar under
+to the [20 / 30 / 40 / 50]% of the poorest French people only
+\series default
+\bar default
+.
  This would imply: 
 \end_layout
 
@@ -1013,8 +1123,8 @@ an increase of 13% in the price of gas, and 15% in the price of heating
 
 \begin_layout Itemize
 an annual payment of [550 / 360 / 270 / 220]€ for each adult earning less
- than [780 / 1140 / 1430 / 1670]€ per month (services included, before withholdi
-ng tax); 
+ than [780 / 1140 / 1430 / 1670]€ per month (welfare benefits included,
+ before withholding tax); 
 \end_layout
 
 \begin_layout Itemize
@@ -1023,7 +1133,7 @@ no compensation for the others.
 \end_layout
 
 \begin_layout Standard
-We estimate that in your household, [number of recipients] people would
+We estimate that in your household, [number of recipients] persons would
  receive this payment.
  
 \begin_inset Newline newline
@@ -1033,16 +1143,14 @@ We estimate that in your household, [number of recipients] people would
 \begin_inset Newline newline
 \end_inset
 
-In terms of purchasing power, would your household be a winner or a loser
- with such a measure? 
+In terms of purchasing power, would your household win or lose with such
+ a measure? 
 \emph on
 
 \begin_inset Newline newline
 \end_inset
 
-Winner; Unaffected; Loser
-\emph default
- 
+Win; Be unaffected; Lose
 \end_layout
 
 \begin_layout Enumerate
@@ -1071,7 +1179,7 @@ In which cases would you be in favor of increasing the carbon tax? I would
 
 \begin_deeper
 \begin_layout Enumerate
-a payment for the 50% poorest French people (those earning less than 1670€
+a payment to the 50% poorest French people (those earning less than 1670€
  per month) 
 \end_layout
 
@@ -1558,11 +1666,11 @@ Yes, it would not be very difficult for me; Yes, but it would bother me;
 \end_layout
 
 \begin_layout Paragraph
-Politics
+Politics and media
 \end_layout
 
 \begin_layout Enumerate
-How interested are you in politics? 
+How much are you interested in politics? 
 \emph on
 
 \begin_inset Newline newline
@@ -1661,8 +1769,11 @@ Poor countries will do better on their own than with our help; Public spending
 \end_layout
 
 \begin_layout Enumerate
-The sliders below allow you to express your wishes regarding the evolution
- of public spending by 2022.
+The sliders below allow you to 
+\series bold
+express your wishes regarding the evolution of public spending
+\series default
+ by 2022.
  
 \begin_inset Newline newline
 \end_inset
@@ -1683,7 +1794,11 @@ For example, if you move the Health System slider one notch to the right,
 \begin_inset Newline newline
 \end_inset
 
-A slider also controls the level of revenues (i.e.
+
+\series bold
+A slider also controls the level of revenues
+\series default
+ (i.e.
  taxes): when government revenues increase, the deficit decreases, and vice
  versa.
  A variation in income may result in a tax variation for all French people,
@@ -1710,7 +1825,7 @@ How confident are you that the evolution of public expenditures you have
 \begin_inset Newline newline
 \end_inset
 
-Somewhat confident; Not really confident; PNR (Don't know, don't say) 
+Somewhat confident; Not really confident; PNR (Don't know, don't say)
 \end_layout
 
 \begin_layout Enumerate
